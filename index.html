@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow — Sprint & Kanban Workspace</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <div class="logo-dot"></div>
+      <div>
+        <h1>TaskFlow</h1>
+        <p class="subtitle">Collaborative Sprint & Kanban Workspace</p>
+      </div>
+    </div>
+
+    <form class="add-task-form" action="#">
+      <input
+        type="text"
+        class="task-input"
+        placeholder="Add a new sprint task..."
+        aria-label="Task title"
+      />
+      <select class="priority-select" aria-label="Task priority">
+        <option value="low">Low Priority</option>
+        <option value="medium" selected>Medium Priority</option>
+        <option value="high">High Priority</option>
+      </select>
+      <button type="submit" class="btn-add">+ Add Task</button>
+    </form>
+  </header>
+
+  <main class="board">
+    <!-- To Do Column -->
+    <section class="column" id="todo">
+      <div class="column-header">
+        <h2>To Do</h2>
+        <span class="task-count">2</span>
+      </div>
+      <div class="task-list">
+        <article class="task-card">
+          <div class="card-top">
+            <span class="priority-badge priority-high">High</span>
+            <span class="due-date">Dec 26, 2026</span>
+          </div>
+          <h3 class="task-title">Design authentication wireframes</h3>
+          <p class="task-desc">Create responsive login and signup layouts for the sprint workspace.</p>
+        </article>
+
+        <article class="task-card">
+          <div class="card-top">
+            <span class="priority-badge priority-medium">Medium</span>
+            <span class="due-date">Dec 28, 2026</span>
+          </div>
+          <h3 class="task-title">Set up starter JSON data</h3>
+          <p class="task-desc">Define schema for task ID, title, priority, status, and due date.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- In Progress Column -->
+    <section class="column" id="in-progress">
+      <div class="column-header">
+        <h2>In Progress</h2>
+        <span class="task-count">2</span>
+      </div>
+      <div class="task-list">
+        <article class="task-card">
+          <div class="card-top">
+            <span class="priority-badge priority-high">High</span>
+            <span class="due-date">Dec 24, 2026</span>
+          </div>
+          <h3 class="task-title">Build responsive Kanban grid</h3>
+          <p class="task-desc">Use CSS Grid with three equal columns and mobile stacking support.</p>
+        </article>
+
+        <article class="task-card">
+          <div class="card-top">
+            <span class="priority-badge priority-low">Low</span>
+            <span class="due-date">Dec 29, 2026</span>
+          </div>
+          <h3 class="task-title">Refine glassmorphism card UI</h3>
+          <p class="task-desc">Tune subtle borders, hover states, and glowing accent shadows.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Done Column -->
+    <section class="column" id="done">
+      <div class="column-header">
+        <h2>Done</h2>
+        <span class="task-count">2</span>
+      </div>
+      <div class="task-list">
+        <article class="task-card">
+          <div class="card-top">
+            <span class="priority-badge priority-medium">Medium</span>
+            <span class="due-date">Dec 23, 2026</span>
+          </div>
+          <h3 class="task-title">Initialize Git repository</h3>
+          <p class="task-desc">Set up project folder structure and push initial commit to GitHub.</p>
+        </article>
+
+        <article class="task-card">
+          <div class="card-top">
+            <span class="priority-badge priority-low">Low</span>
+            <span class="due-date">Dec 22, 2026</span>
+          </div>
+          <h3 class="task-title">Configure CSS colour variables</h3>
+          <p class="task-desc">Create theme tokens for dark background, cyan accents, and priorities.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
